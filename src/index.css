@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;450;600;700;900&family=Noto+Sans+SC:wght@300;400;650;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scroll area cleaners */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  background-color: #F9F9FF;
+  font-family: var(--font-sans);
+}
+
+.success-bg-pattern {
+  background-color: #f9f9ff;
+  background-image: radial-gradient(#dee1ff 1.2px, transparent 1.2px);
+  background-size: 24px 24px;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "选书演示",
+  "description": "一个优雅的图书浏览、组合套书选择、自主选单与信息录入演示系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
